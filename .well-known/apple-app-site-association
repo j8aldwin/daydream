@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["65K6V4C4A4.com.jensenbaldwin.daydream"],
+        "components": [
+          { "/": "/r/*", "comment": "Referral links: https://usedaydream.app/r/CODE opens Daydream when it is installed." }
+        ]
+      }
+    ]
+  }
+}

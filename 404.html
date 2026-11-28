@@ -1,0 +1,49 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Daydream</title>
+<meta property="og:title" content="You're invited to Daydream"><meta property="og:description" content="Build better sleep. Use your friend's code when you set up Daydream.">
+<link rel="stylesheet" href="/style.css">
+<style>
+.code{font:600 34px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;margin:20px 0 8px}
+button{font:600 17px/1 -apple-system,BlinkMacSystemFont,sans-serif;color:#fff;background:#6825F5;border:0;border-radius:14px;padding:17px 22px;width:100%;max-width:360px;margin-top:20px;cursor:pointer}
+#invite{display:none}
+</style></head>
+<body><main><header><a href="/">Daydream</a></header>
+<!-- Referral landing for https://usedaydream.app/r/CODE when Daydream is not installed (with it installed, iOS opens
+     the app through the universal link and this page never loads). GitHub Pages serves this file for any unknown path.
+     The button copies the code (the app reads it back only when the person taps Paste) and goes to the App Store
+     through the referral-redirect function, which logs the click. -->
+<section id="invite">
+<h1>You're invited to Daydream</h1>
+<p>Build better sleep. Use your friend's code when you set up Daydream.</p>
+<p class="code" id="code"></p>
+<button id="go" type="button">Copy code and get Daydream</button>
+<p class="quiet">In Daydream, tap Paste on the invite step, or type the code.</p>
+</section>
+<section id="missing"><h1>Page not found</h1><p><a href="/">Go to Daydream</a></p></section>
+<script>
+(function () {
+  var match = location.pathname.match(/^\/r\/([2-9A-HJKMNP-Za-hjkmnp-z]{6})\/?$/);
+  if (!match) return;
+  var code = match[1].toUpperCase();
+  var redirect = "https://bkivjjgzdyxdeevlfcpc.supabase.co/functions/v1/referral-redirect?c=" + code;
+  // A random key for this visit only, so the beacon and the button count as one click. Not stored anywhere.
+  var visit = Math.random().toString(36).slice(2, 12);
+  document.getElementById("missing").style.display = "none";
+  document.getElementById("invite").style.display = "block";
+  document.getElementById("code").textContent = code;
+  try { navigator.sendBeacon(redirect + "&k=" + visit); } catch (e) {}
+  var button = document.getElementById("go");
+  button.addEventListener("click", function () {
+    var go = function () { location.href = redirect + "&k=" + visit; };
+    var text = "Daydream invite code: " + code;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        button.textContent = "Copied";
+        setTimeout(go, 500);
+      }, go);
+    } else {
+      go();
+    }
+  });
+})();
+</script>
+</main></body></html>
