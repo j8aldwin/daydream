@@ -1,4 +1,101 @@
-<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Daydream</title><link rel="stylesheet" href="style.css"></head>
-<body><main><header><a href="./">Daydream</a></header>
-<h1>Daydream</h1><p>Sleep habits you keep. Habits in the day, a bedtime screens lock, an alarm with a wake-up task, and a town that grows with every night that counts.</p>
-<nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></main></body></html>
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daydream: build your sleep</title>
+<meta name="description" content="Daydream is a sleep app for iPhone. Habits by day, phone down at night, up with the light.">
+<meta name="theme-color" content="#07061A">
+<meta name="color-scheme" content="dark">
+<meta name="apple-itunes-app" content="app-id=6835225331">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Daydream: build your sleep">
+<meta property="og:description" content="Habits by day, phone down at night, up with the light.">
+<meta property="og:image" content="https://usedaydream.app/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://usedaydream.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://usedaydream.app/media/og.jpg">
+<link rel="icon" href="media/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="media/apple-touch-icon.png">
+<link rel="preload" href="media/fonts/MonaSansVF.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="home.css">
+<script>document.documentElement.className = "js";</script>
+</head>
+<body>
+
+<div class="canvas" aria-hidden="true"><div class="dawn"></div></div>
+
+<header class="bar">
+  <a class="bar-mark" href="#top" aria-label="Daydream"><img src="media/wordmark.svg" alt="Daydream" width="118" height="25"></a>
+</header>
+
+<!-- Get the app: one pill, centred and always there; a click always goes to the App Store.
+     Laptops: resting the pointer on it opens it into a QR code to scan with the phone. -->
+<a class="get" data-get href="https://apps.apple.com/app/id6835225331">
+  <span class="get-pill">Get the app</span>
+  <span class="get-card" aria-hidden="true">
+    <span class="get-qr" data-qr></span>
+    <span class="get-scan">Scan with your iPhone camera</span>
+    <span class="get-hint">or click to open the App Store</span>
+  </span>
+</a>
+
+<main id="top">
+  <section class="hero">
+    <video class="hero-film" muted loop playsinline autoplay preload="none" aria-hidden="true"
+      data-phone="media/hero-phone.mp4" data-phone-poster="media/hero-phone-poster.jpg"
+      data-desktop="media/hero-desktop.mp4" data-desktop-poster="media/hero-desktop-poster.jpg"></video>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <h1 class="big hero-title">Build your sleep.</h1>
+    <div class="podium">
+      <figure class="phone p-left">
+        <div class="screen">
+          <img class="shot" src="media/ui/lock-winddown.webp" alt="Daydream's wind-down lock: bed in 45 minutes, three wind-down ideas and a sleep sound" width="660" height="1435" fetchpriority="high">
+        </div>
+      </figure>
+      <figure class="phone p-right">
+        <div class="screen">
+          <img class="shot" src="media/ui/alarm-ring.webp" alt="Daydream's alarm ringing at sunrise at 7:46" width="660" height="1435" fetchpriority="high">
+        </div>
+      </figure>
+      <figure class="phone p-centre">
+        <div class="screen">
+          <img class="shot" src="media/ui/home-night.webp" alt="Daydream's Home at night: your town under the stars and a sleep score of 83" width="660" height="1435" fetchpriority="high">
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="say" aria-label="Why Daydream">
+    <p class="line"><span>Longevity</span> <span>starts with sleep.</span></p>
+  </section>
+  <section class="say">
+    <p class="line"><span>Others judge</span> <span>last night.</span> <span>Daydream</span> <span>builds tonight.</span></p>
+  </section>
+  <section class="say">
+    <p class="line"><span>Habits by day.</span> <span>Phone down</span> <span>at night.</span> <span>Up with</span> <span>the light.</span></p>
+  </section>
+
+  <section class="end">
+    <div class="end-in">
+      <img class="end-icon" src="media/app-icon.png" alt="" width="112" height="112">
+      <h2 class="big">Start tonight.</h2>
+      <div class="end-get">
+        <a class="badge" href="https://apps.apple.com/app/id6835225331"><img src="media/app-store-badge.svg" alt="Download on the App Store" width="164" height="55"></a>
+        <div class="qr" aria-hidden="true"><div data-qr></div><span>Scan with your<br>iPhone camera</span></div>
+      </div>
+    </div>
+    <footer class="foot">
+      <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+      <span>© 2026 Daydream</span>
+    </footer>
+  </section>
+</main>
+
+<template id="qrSvg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 33 33" shape-rendering="crispEdges"><rect x="-2" y="-2" width="33" height="33" fill="#fff"/><path stroke="#07061A" d="M0 0.5h7m2 0h2m4 0h6m1 0h7m-29 1h1m5 0h1m2 0h2m1 0h2m1 0h1m2 0h1m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m4 0h1m2 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m5 0h1m2 0h2m1 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m6 0h1m1 0h1m2 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h2m1 0h1m2 0h2m3 0h1m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-20 1h1m4 0h1m1 0h5m-21 1h1m2 0h1m1 0h2m1 0h1m2 0h3m5 0h1m1 0h1m1 0h1m-22 1h1m1 0h2m4 0h2m1 0h2m2 0h2m1 0h4m1 0h1m2 0h1m-25 1h1m1 0h3m3 0h3m3 0h2m1 0h3m1 0h3m-27 1h2m1 0h1m2 0h3m1 0h1m1 0h1m6 0h3m3 0h2m-27 1h1m2 0h4m3 0h1m2 0h1m2 0h1m2 0h4m1 0h1m1 0h2m-26 1h3m1 0h1m1 0h2m5 0h6m-21 1h1m1 0h1m1 0h3m1 0h3m5 0h2m3 0h7m-28 1h5m1 0h2m1 0h1m2 0h1m1 0h3m2 0h1m2 0h1m1 0h1m1 0h1m-28 1h1m3 0h4m4 0h3m1 0h3m1 0h2m1 0h1m3 0h1m-27 1h4m2 0h1m6 0h1m2 0h1m2 0h1m1 0h2m1 0h1m2 0h1m-29 1h1m2 0h1m2 0h2m5 0h1m3 0h1m4 0h1m1 0h1m2 0h2m-25 1h2m1 0h1m2 0h1m1 0h2m2 0h3m1 0h4m3 0h2m-29 1h1m2 0h2m1 0h4m1 0h1m2 0h1m5 0h5m1 0h1m-19 1h1m2 0h1m1 0h1m5 0h2m3 0h1m1 0h3m-29 1h7m4 0h1m1 0h2m3 0h1m1 0h1m1 0h1m1 0h1m2 0h1m-28 1h1m5 0h1m1 0h3m2 0h1m1 0h1m2 0h1m1 0h1m3 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m3 0h2m1 0h1m2 0h5m2 0h2m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m1 0h2m4 0h1m1 0h4m-28 1h1m1 0h3m1 0h1m9 0h2m1 0h3m2 0h3m1 0h1m-29 1h1m5 0h1m2 0h1m1 0h1m1 0h1m2 0h2m1 0h3m5 0h1m-28 1h7m1 0h1m1 0h2m1 0h2m1 0h3m1 0h1m3 0h2m1 0h1"/></svg></template>
+
+<script src="main.js" defer></script>
+</body>
+</html>
