@@ -5,7 +5,7 @@
 
 @font-face {
   font-family: "Mona Sans";
-  src: url("media/fonts/MonaSansVF.ttf") format("truetype");
+  src: url("media/fonts/MonaSansVF.woff2") format("woff2");
   font-weight: 200 900;
   font-stretch: 75% 125%;
   font-display: swap;
@@ -191,6 +191,7 @@ figure { margin: 0; }
   .phone { --pw: min(76vw, 320px, 56cqh); --gap: calc(var(--pw) * .9); --side: .84; }
   .badge img { height: 50px; }
   .foot { justify-content: center; text-align: center; }
+  .foot, .foot a { color: var(--ink); }
 }
 
 @media (prefers-reduced-motion: reduce) {

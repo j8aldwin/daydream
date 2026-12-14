@@ -1,5 +1,5 @@
-<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Daydream</title>
-<meta property="og:title" content="You're invited to Daydream"><meta property="og:description" content="Build better sleep. Use your friend's code when you set up Daydream.">
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Daydream</title><meta name="description" content="Build better sleep. Use your friend's code when you set up Daydream."><link rel="icon" href="/media/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/media/apple-touch-icon.png">
+<meta property="og:title" content="You're invited to Daydream"><meta property="og:description" content="Build better sleep. Use your friend's code when you set up Daydream."><meta property="og:image" content="https://usedaydream.app/media/og.jpg">
 <link rel="stylesheet" href="/style.css">
 <style>
 .code{font:600 34px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;margin:20px 0 8px}
@@ -21,6 +21,12 @@ button{font:600 17px/1 -apple-system,BlinkMacSystemFont,sans-serif;color:#fff;ba
 <section id="missing"><h1>Page not found</h1><p><a href="/">Go to Daydream</a></p></section>
 <script>
 (function () {
+  // The January Sleep Reset event's link (until 1 Feb): with the app installed it opens the app; here, the App Store.
+  if (/^\/r\/january-sleep-reset\/?$/i.test(location.pathname)) {
+    document.getElementById("missing").style.display = "none";
+    location.replace("https://apps.apple.com/app/id6835225331?ct=january");
+    return;
+  }
   var match = location.pathname.match(/^\/r\/([0-9]{6}|[2-9A-HJKMNP-Za-hjkmnp-z]{6})\/?$/);
   if (!match) return;
   var code = match[1].toUpperCase();

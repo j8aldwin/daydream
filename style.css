@@ -1,4 +1,4 @@
-:root{--bg:#FFFFFF;--ink:#14121C;--quiet:#5D5A68;--line:#E7E5EC;--accent:#F06B1B}
+:root{--bg:#FFFFFF;--ink:#14121C;--quiet:#5D5A68;--line:#E7E5EC;--accent:#B84A00}
 @media (prefers-color-scheme:dark){:root{--bg:#1C1833;--ink:#F4F2FA;--quiet:#B5B0C8;--line:#2E2950;--accent:#B79CFF}}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif}
